@@ -1,2 +1,8 @@
-# Personal-AI-OS
-A concept proposal for intent-centered mobile operating systems.
+
+ai
+ai-agent
+mobile-os
+operating-system
+future-computing
+automation
+llm
